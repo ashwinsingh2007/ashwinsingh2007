@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ashwinsingh2007/ashwinsingh2007/main/assets/hero.svg" width="100%" alt="Ashwani Kumar, Platform Engineer"/>
+  <img src="https://raw.githubusercontent.com/ashwinsingh2007/ashwinsingh2007/main/assets/hero.svg" width="100%" alt="Ashwani Kumar, Platform Engineer: AI, backend, infra and web"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=720&lines=Platform+Engineer%3A+backend+and+infrastructure;Writing+Beyond+CRUD%3A+free+system+design+for+devs;Building+Sanchay%3A+an+AI+money+manager+for+your+Mac;Building+J.A.R.V.I.S%3A+a+personal+AI+agent" alt="Platform Engineer, writer of Beyond CRUD, builder of Sanchay and J.A.R.V.I.S"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=720&lines=Platform+Engineer%3A+AI%2C+backend%2C+infra%2C+web;Writing+Beyond+CRUD%3A+free+system+design+for+devs;Building+Sanchay%3A+an+AI+money+manager+for+your+Mac;Building+J.A.R.V.I.S%3A+a+personal+AI+agent" alt="Platform Engineer for AI, backend, infra and web, writer of Beyond CRUD, builder of Sanchay and J.A.R.V.I.S"/>
 </p>
 
 <p align="center">
@@ -23,12 +23,12 @@
 
 I've been building software for about ten years, mostly on the backend: service design, APIs, queues, databases and the infrastructure under them. I build the frontend too when the product needs it, so I usually own a feature from the schema to the screen.
 
-I work as a Platform Engineer on real-time backend services and the infrastructure under them. Outside work I give back to the developer community through [Beyond CRUD](https://beyondcrud.dev), a free system design site, and I build open-source AI apps for the Mac.
+I work as a Platform Engineer across AI, backend, infrastructure and web. Outside work I give back to the developer community through [Beyond CRUD](https://beyondcrud.dev), a free system design site, and I build open-source AI apps for the Mac.
 
 ```yaml
 ashwani@mac
 -----------
-Role        : Platform Engineer
+Role        : Platform Engineer · AI · Backend · Infra · Web
 Previously  : Lead Software Engineer @ Radius Agent
 Uptime      : 10 years, mostly backend
 Location    : Bangalore, India
