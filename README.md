@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ashwinsingh2007/ashwinsingh2007/main/assets/hero.svg" width="100%" alt="Ashwani Kumar, Platform Engineer at browserless"/>
+  <img src="https://raw.githubusercontent.com/ashwinsingh2007/ashwinsingh2007/main/assets/hero.svg" width="100%" alt="Ashwani Kumar, Platform Engineer"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=720&lines=Platform+Engineer+%40+browserless;Writing+Beyond+CRUD%3A+free+system+design+for+devs;Building+Sanchay%3A+an+AI+money+manager+for+your+Mac;Building+J.A.R.V.I.S%3A+a+personal+AI+agent" alt="Platform Engineer at browserless, writer of Beyond CRUD, builder of Sanchay and J.A.R.V.I.S"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=720&lines=Platform+Engineer%3A+backend+and+infrastructure;Writing+Beyond+CRUD%3A+free+system+design+for+devs;Building+Sanchay%3A+an+AI+money+manager+for+your+Mac;Building+J.A.R.V.I.S%3A+a+personal+AI+agent" alt="Platform Engineer, writer of Beyond CRUD, builder of Sanchay and J.A.R.V.I.S"/>
 </p>
 
 <p align="center">
@@ -23,12 +23,12 @@
 
 I've been building software for about ten years, mostly on the backend: service design, APIs, queues, databases and the infrastructure under them. I build the frontend too when the product needs it, so I usually own a feature from the schema to the screen.
 
-I work at [browserless](https://www.browserless.io) as a Platform Engineer, on the services that run long-lived browser sessions at scale. Outside work I give back to the developer community through [Beyond CRUD](https://beyondcrud.dev), a free system design site, and I build open-source AI apps for the Mac.
+I work as a Platform Engineer on real-time backend services and the infrastructure under them. Outside work I give back to the developer community through [Beyond CRUD](https://beyondcrud.dev), a free system design site, and I build open-source AI apps for the Mac.
 
 ```yaml
-ashwani@browserless
--------------------
-Role        : Platform Engineer @ browserless
+ashwani@mac
+-----------
+Role        : Platform Engineer
 Previously  : Lead Software Engineer @ Radius Agent
 Uptime      : 10 years, mostly backend
 Location    : Bangalore, India
@@ -108,7 +108,7 @@ Recent writing:
 
 | When | Role | What I did |
 |------|------|------------|
-| 2025 to now | Platform Engineer, **browserless** | TypeScript and Node.js services that manage long-lived browser sessions over WebSockets and the Chrome DevTools Protocol, plus the containerized browser infrastructure behind them on AWS, GCP and DigitalOcean. |
+| 2025 to now | **Platform Engineer** | Real-time TypeScript and Node.js services over WebSockets, and the containerized infrastructure behind them on AWS, GCP and DigitalOcean. |
 | 2021 to 2026 | Lead Software Engineer, **Radius Agent** | Led the full-stack team behind Listings, Contracts, Leaderboard and the CRM. Built Mel, an AI assistant that reads contracts and surfaces leads; daily active users grew 150% after launch. Ran AI workshops that lifted team productivity by about 70%. |
 | 2023 to 2026 | Co-founder, **Cosmosone** | An iOS app for anonymous messages between friends. Built the backend and APIs and shipped it to the App Store. |
 | 2019 to 2021 | Senior Software Engineer, **RentoMojo** | Took automated KYC checks from 27% to 88%. Moved data services and ETL from AWS to Azure at about 20% lower cost. A chatbot and IVR cut inbound calls and emails by more than 30%. |
